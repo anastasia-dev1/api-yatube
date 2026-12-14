@@ -12,7 +12,6 @@ DEBUG = True
 ALLOWED_HOSTS = ['*']
 
 
-# Приложения проекта
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -58,14 +57,12 @@ TEMPLATES = [
 WSGI_APPLICATION = 'yatube_api.wsgi.application'
 
 
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
-
 
 
 AUTH_PASSWORD_VALIDATORS = [
@@ -91,7 +88,6 @@ TIME_ZONE = 'UTC'
 USE_I18N = True
 
 USE_TZ = True
-
 
 
 STATIC_URL = '/static/'
